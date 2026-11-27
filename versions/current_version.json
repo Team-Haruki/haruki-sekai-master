@@ -3,10 +3,10 @@
   "systemProfile": "production",
   "appVersion": "7.1.0",
   "multiPlayVersion": "miku",
-  "assetVersion": "7.1.0.80",
+  "assetVersion": "7.1.0.90",
   "appVersionStatus": "available",
-  "dataVersion": "7.1.0.82",
-  "assetHash": "aaa27b13-7c03-4bd9-a018-c4f9b6d863cf",
+  "dataVersion": "7.1.0.92",
+  "assetHash": "e32b92ba-d14c-4c1b-8057-75b4aeb2b5eb",
   "removeAssetVersion": "1.13.0.30",
   "cdnVersion": 0
 }
