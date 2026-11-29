@@ -7530,6 +7530,12 @@
     "seq": 0
   },
   {
+    "id": 1320,
+    "musicId": 797,
+    "musicTag": "all",
+    "seq": 0
+  },
+  {
     "id": 1324,
     "musicId": 382,
     "musicTag": "vocaloid",
@@ -10444,5 +10450,11 @@
     "musicId": 830,
     "musicTag": "light_music_club",
     "seq": 6
+  },
+  {
+    "id": 2028,
+    "musicId": 797,
+    "musicTag": "idol",
+    "seq": 4
   }
 ]
