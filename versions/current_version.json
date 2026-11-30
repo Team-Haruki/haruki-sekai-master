@@ -1,11 +1,11 @@
 {
-  "appHash": "833770f2-7169-40b3-bb69-c0d27f312156",
+  "appHash": "6db704c5-ef80-4920-b7a4-bbddb7478093",
   "systemProfile": "production",
-  "appVersion": "7.1.0",
+  "appVersion": "7.1.1",
   "multiPlayVersion": "miku",
   "assetVersion": "7.1.0.100",
   "appVersionStatus": "available",
-  "dataVersion": "7.1.0.100",
+  "dataVersion": "7.1.0.102",
   "assetHash": "031ee347-8f39-4d65-91c1-00a91ad08f1d",
   "removeAssetVersion": "1.13.0.30",
   "cdnVersion": 0
