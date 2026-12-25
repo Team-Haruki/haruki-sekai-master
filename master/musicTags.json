@@ -10056,6 +10056,12 @@
     "seq": 0
   },
   {
+    "id": 1783,
+    "musicId": 827,
+    "musicTag": "all",
+    "seq": 0
+  },
+  {
     "id": 1784,
     "musicId": 828,
     "musicTag": "all",
@@ -10076,6 +10082,12 @@
   {
     "id": 1797,
     "musicId": 841,
+    "musicTag": "all",
+    "seq": 0
+  },
+  {
+    "id": 1812,
+    "musicId": 856,
     "musicTag": "all",
     "seq": 0
   },
@@ -10502,6 +10514,18 @@
   {
     "id": 2033,
     "musicId": 778,
+    "musicTag": "vocaloid",
+    "seq": 1
+  },
+  {
+    "id": 2034,
+    "musicId": 827,
+    "musicTag": "vocaloid",
+    "seq": 1
+  },
+  {
+    "id": 2035,
+    "musicId": 856,
     "musicTag": "vocaloid",
     "seq": 1
   }

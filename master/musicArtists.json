@@ -1708,5 +1708,15 @@
     "id": 354,
     "name": "もくろ",
     "pronunciation": "もくろ"
+  },
+  {
+    "id": 355,
+    "name": "霧四面体",
+    "pronunciation": "きりしめんたい"
+  },
+  {
+    "id": 356,
+    "name": "NIL",
+    "pronunciation": "にる"
   }
 ]
